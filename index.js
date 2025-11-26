@@ -3,7 +3,7 @@ const app = express();
 
 app.get("/", (req, res) => {
   res.json({
-    equipo: ["Integrante 1", "Integrante 2", "Integrante 3"]
+    equipo: ["Cristhian Loya", "Sebastian Nevarez"]
   });
 });
 
